@@ -5,8 +5,11 @@
 ========================================================================== */
 
 body{
-	background-color: white;
+	background-color:#243B67;
 	
+}
+main{
+	background-color:#7799B8 ;
 }
 
 /* Mise en page (positionnement)
@@ -18,10 +21,118 @@ body{
 	margin: 0 auto;
 }
 
+.grid-column{
+     display: grid;
+	 grid-template-columns: 1fr 1fr 1fr 1fr;
+	 gap: 10px;
+	 
+	 
+	 
+
+	 img{
+		width: 100%;
+		max-width: 600px;
+		
+
+	 }
+
+}
+
+.image{
+	grid-column: 3 / span 2;
+	grid-row:1 /span 2 ;
+	
+}
+.image4{
+	grid-column: 1/ span 2;
+	
+	grid-row: 2/span 2;
+	border: 1px solid black;
+}
 
 /* Header / Navigations / Footer 
 ========================================================================== */
+header{
+	background-color: grey;
+	img{
+		width: 60%;
+	}
+}
+.flex-cote{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+.li-inline{
+	li {
+		display: inline-block;
+	}
+}
 
+.nav-style{
+	li{
+		padding: 30px;
+		margin: 10px;
+		background-color: rgb(15, 15, 123);
+		color: rgb(218, 215, 215);
+		text-transform: uppercase;
+		display: inline-block;
+		border-radius: 100%;
+		
+	}
+	a{
+		color: white;
+		text-decoration: none;
+	}
+}
+ a :hover{
+	background-color: black;
+	color: grey;
+	text-decoration: dotted;
+ }
+
+ .grid-column2{
+	text-align: center;
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr ;
+	
+	gap: 50px;
+	img{
+		width: 100%;
+		max-width: 400px;
+		border: solid black 2px;
+	}
+
+	p{
+		
+		font-size: large;
+		
+	}
+	a{
+		
+		padding: 10px;
+		background-color: pink;
+		margin: 10px;
+		border: solid 2px black;
+		border-radius: 10px;
+		text-decoration: none;
+	}
+	
+ }
+
+ .align-center{
+	display: flex;
+
+ }
+ h2{
+	text-align: center;
+	padding: 20px;
+	margin: 10px;
+	background-color: darkcyan;
+	border: 2px solid black;
+	margin-bottom: 50px;
+	margin-top: 50px;
+ }
 
 
 /* Composantes générales (exemples : section, cartes, tableaux, etc.)

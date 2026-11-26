@@ -50,15 +50,15 @@ footer{
 }
 
 .image {
-	grid-column: 3 / span 2;
-	grid-row: 1 /span 2;
+	grid-column: span 2;
+	grid-row: span 2;
 
 }
 
 .image4 {
-	grid-column: 1/ span 2;
+	grid-column:  span 2;
 
-	grid-row: 2/span 2;
+	grid-row: span 2;
 	border: 1px solid black;
 }
 
@@ -97,10 +97,7 @@ header {
 
 	}
 
-	a :hover {
-		color: white;
-		text-decoration: none;
-	}
+	
 }
 
 a :hover {
@@ -120,7 +117,7 @@ a :hover {
 		width: 100%;
 		max-width: 400px;
 		border: solid black 2px;
-		
+		padding: 20px;
 		margin: 5px;
 		background-color: #B8C8D8;
 		border-radius: 20px;
@@ -145,8 +142,22 @@ a :hover {
 }
 
 .align-center {
-	display: flex;
+text-align: center;
 
+}
+label{
+	display: block;
+}
+input{
+	margin-bottom: 50px;
+}
+legend{
+	margin-bottom: 30px;
+	font-size: large;
+	font-style: italic;
+	font-weight: 200;
+	padding: 20px 20px;
+	background-color: #B8C8D8;
 }
 
 h2 {
@@ -165,7 +176,7 @@ h2 {
 	padding: 30px;
 }
 .charger-mobile{
-	
+	display: ;
 }
 
 
@@ -183,7 +194,10 @@ h2 {
 	.grid-column{
 		grid-template-columns: 1fr 1fr 1fr ;
 	}
-
+	.image{
+		grid-row: auto;
+		grid-column: auto ;
+	}
 
 
 	
@@ -195,7 +209,7 @@ h2 {
 	}
 
 	.grid-column{
-		grid-template-columns: 1fr 1fr 1fr ;
+		grid-template-columns: 1fr 1fr  ;
 	}
 	.flex-cote{
 		flex-direction: column;

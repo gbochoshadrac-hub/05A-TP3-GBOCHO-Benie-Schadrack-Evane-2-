@@ -8,17 +8,76 @@
 
 body {
 	background-color: #243B67;
+	color: #1F2937;
 
 }
 
 main {
-	background-color: #e8eaeb;
+	background-color: #E8EAEB;
 	padding: 20px;
 	border-radius: 20px;
 }
 
 footer {
+	font-size: 20px;
+	text-align: center;
+	background-color: #243B67;
 	margin-top: 50px;
+
+	img {
+		width: 20%;
+		max-width: 100%;
+		margin-right: 10px;
+
+
+	}
+
+	a {
+		text-decoration: none;
+
+
+		font-size: 20px;
+		color: aliceblue;
+		margin-right: 10px;
+		border: 1px;
+
+
+
+	}
+}
+footer {
+    background-color: coral;
+    padding: 25px;
+    border-radius: 15px 15px 0 0;
+    margin-top: 50px;
+    text-align: center;
+}
+
+.footer-info {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 20px;
+}
+
+.footer-info img {
+    width: 120px;
+    max-width: 100%;
+}
+
+.footer-info a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.footer-info a:hover {
+    text-decoration: underline;
+}
+
+.espace-moitié p {
+    margin: 5px 0;
 }
 
 
@@ -66,7 +125,7 @@ footer {
 /* Header / Navigations / Footer 
 ========================================================================== */
 header {
-	background-color: grey;
+	background-color: #243B67;
 
 	img {
 		width: 60%;
@@ -79,6 +138,18 @@ header {
 	display: flex;
 	justify-content: space-between;
 	align-items: center;
+}
+.margin-top{
+	margin-top: 20px;
+}
+
+.flex-cote2 {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+.margin-top{
+	margin-top: 20px;
 }
 
 .li-inline {
@@ -102,10 +173,22 @@ header {
 
 }
 
-a :hover {
-	background-color: black;
+a:hover {
+	background-color: #4E6E9E;
 	color: grey;
 	text-decoration: dotted;
+}
+
+.img-spe {
+	a {
+		border: solid black 2px;
+		
+		margin: 5px;
+		background-color: #4E6E9E;
+		border-radius: 20px;
+
+	}
+
 }
 
 .grid-column2 {
@@ -134,7 +217,7 @@ a :hover {
 	a {
 
 		padding: 10px;
-		background-color: pink;
+		background-color: #4E6E9E;
 		margin: 10px;
 		border: solid 2px black;
 		border-radius: 10px;
@@ -146,6 +229,7 @@ a :hover {
 .display-inline {
 
 	margin-top: 20px;
+
 	label {
 		display: inline-block;
 	}
@@ -154,25 +238,86 @@ a :hover {
 
 .display {
 	font-size: 30px;
+
 	a {
-		
+
 		padding: 10px;
 		border-radius: 20px;
 		text-decoration: none;
 		font-size: large;
 		font-style: italic;
-		color: red;
+		color: #4E6E9E;
 	}
 }
-.width{
-	width: 50% ;
-	max-width: auto;
+
+.width {
+	width: 100%;
+	max-width:100% ;
 }
 
-.form{
-	background-color: rgb(57, 57, 156);
+.form {
+	background-color: #F8F9FA;
 	border: solid black 2px;
 	margin-right: 10px;
+}
+
+.fiche-employe {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 50px;
+    align-items: center;
+}
+
+.bloc-photo {
+   width: 25%;
+}
+
+.fiche-photo {
+    width: 100%;
+    max-width: 250px;
+    border: 2px solid black;
+    display: block;
+}
+
+.bloc-info {
+    width: 75%;
+}
+
+.ligne-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid black;
+    padding: 15px;
+}
+
+.ligne-info a {
+    text-decoration: none;
+    background-color: #9dafc1;
+    border-radius: 20px;
+    padding: 8px 15px;
+    color: black;
+}
+
+.horaire-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #9DAFC1;
+}
+
+th,
+td {
+    border: 1px solid black;
+    padding: 15px;
+    text-align: center;
+}
+
+th {
+    background-color: #9dafc1;
 }
 
 
@@ -198,6 +343,13 @@ a :hover {
 
 
 }
+.menu-mobile{
+	display: none;
+	img{
+		width: 40px;
+	}
+}
+
 
 .container-video {
 	display: block;
@@ -223,7 +375,7 @@ legend {
 	font-style: italic;
 	font-weight: 200;
 	padding: 20px 20px;
-	background-color: #9dafc1;
+	background-color: ##9DAFC1;
 }
 
 h2 {
@@ -244,7 +396,7 @@ h2 {
 }
 
 .charger-mobile {
-	display: ;
+	display:block ;
 }
 
 
@@ -281,10 +433,21 @@ h2 {
 	.grid-column {
 		grid-template-columns: 1fr 1fr;
 	}
+	.nav-style{
+		display: none;
+	}
+	
 
 	.flex-cote {
-		flex-direction: column;
+		flex-direction: row;
 	}
+
+
+	.flex-cote2 {
+		flex-direction: column;
+		width: 100%;
+	}
+
 
 	.image {
 		grid-row: auto;
@@ -294,6 +457,20 @@ h2 {
 	.cacher-mobile {
 		display: none;
 	}
+	.menu-mobile{
+		display: block;
+	}
+
+	.footer-info {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .footer-info img {
+        width: 150px;
+    }
+
+}
 }
 
 

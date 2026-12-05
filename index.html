@@ -4,97 +4,141 @@
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>Gabarit de site web</title>
+	<title>ÉquiGest - Accueil</title>
 	<link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-	<!-- Vous devez ajouter vos balises sous ce commentaire -->
 
 	<header>
 
-		<div class="flex-cote  container">
-			<h1><a href="index.html"><img src="img/equigest-logo-pale.png" alt=""></a></h1>
+		<div class="flex-cote container">
+
+			<h1>
+				<a href="index.html">
+					<img src="img/equigest-logo-pale.png" alt="Logo EquiGest">
+				</a>
+			</h1>
 
 			<div>
+
 				<nav class="nav-style">
-					<ul class="">
-						<li><a href="Page-Employés.html"  target="_blank">Employés</a></li>
-						<li><a href="#">Créer un compte</a></li>
-						<li><a href="#">Mon compte</a></li>
+					<ul>
+						<li><a href="Page-Employés.html" target="_blank">Employés</a></li>
+						<li><a href="Créer-employé.html" target="_blank">Créer un compte</a></li>
+						<li><a href="Fiche employé.html" target="_blank">Mon compte</a></li>
 					</ul>
 				</nav>
+
+				<a href="#">
+					<img src="img/menu-mobile.svg" alt="Menu mobile" class="menu-mobile">
+				</a>
+
 			</div>
+
 		</div>
 
-
-
-
 	</header>
+
 	<div class="container">
 
 		<main>
+
 			<div class="container">
 
-				<h1>Slogan à choisir</h1>
+				<h1>Gérez votre équipe simplement</h1>
 
 				<div class="grid-column">
-					<a href="Page-Employés.html" target="_blank"><img src="img/employes/employe-1.jpg" alt="" class="cacher-mobile"></a>
-					<img src="img/employes/employe-2.jpg" alt="" class="cacher-mobile">
-					<img src="img/employes/employe-3.jpg" alt="" class="image cacher-mobile ">
-					<form action="" class="image4 align-center">
-						<legend>Connexion</legend>
-						<div>
-							<label for="E-mail">E-mail</label>
-							<input type="email" name="E-mail" id="E-mail">
-						</div>
 
-						<div>
-							<label for="Password">Mot de passe</label>
-							<input type="password" name="Password" id="password">
-						</div>
+					<a href="Page-Employés.html">
+						<img src="img/employes/employe-1.jpg" alt="Employé 1" class="cacher-mobile">
+					</a>
 
-						<div>
+					<img src="img/employes/employe-2.jpg" alt="Employé 2" class="cacher-mobile">
 
-							<input type="submit" value="Se connecter" id="submit">
-						</div>
+					<img src="img/employes/employe-3.jpg" alt="Employé 3" class="image cacher-mobile">
+
+					<form action="https://httpbin.org/post" method="post" class="image4 align-center">
+
+						<fieldset>
+
+							<legend>Connexion</legend>
+
+							<div>
+								<label for="email">E-mail</label>
+								<input type="email" id="email" name="email" required>
+							</div>
+
+							<div>
+								<label for="password">Mot de passe</label>
+								<input type="password" id="password" name="password" required>
+							</div>
+							<div class="display-inline">
+								<input type="radio" name="souvenir" id="souvenir" checked>
+								<label for="souvenir">Se souvenir de moi</label>
+							</div>
+
+							<div>
+								<input type="submit" value="Se connecter">
+							</div>
+
+						</fieldset>
+
 					</form>
-					<img src="img/employes/employe-5.jpg" alt="">
-					<img src="img/employes/employe-7.jpg" alt="">
+
+					<img src="img/employes/employe-5.jpg" alt="Employé 5">
+
+					<img src="img/employes/employe-7.jpg" alt="Employé 7">
 
 				</div>
 
-				<h2>Découvrez les fonctionalités</h2>
+				<h2>Découvrez les fonctionnalités</h2>
 
 				<div>
-					<video class="container-video" loop autoplay muted>
+
+					<video class="container-video" autoplay muted loop>
+
 						<source src="video/17278159_3840_2160_24fps.mp4" type="video/mp4">
 
-						Votre navigateur ne supporte pas la balise audio.
+						Votre navigateur ne supporte pas la vidéo HTML5.
 
 					</video>
+
 				</div>
-
-
-
-
-
 
 			</div>
 
-
 		</main>
+
 	</div>
 
-	<footer>
-		<img src="" alt="">
+	<div class="container">
 
+		<footer>
 
+			<div class="footer-info">
 
+				<img src="img/equigest-logo.png" alt="Logo ÉquiGest">
 
+				<a href="#">
+					1660, Boulevard de l'Entente
+				</a>
 
+				<a href="tel:5813970672">
+					581 397 0672
+				</a>
 
-	</footer>
+			</div>
+
+			<div class="espace-moitié">
+				<p>Site réalisé par : Evane</p>
+				<p>Dans le cadre du cours : Interfaces Web</p>
+				<p>Cégep Garneau</p>
+			</div>
+
+		</footer>
+
+	</div>
 
 </body>
 
